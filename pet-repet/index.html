@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Repet | Estética, clínica, creche e hotel pet em Porto Alegre</title>
+<meta name="description" content="Pet Repet, no Moinhos de Vento, em Porto Alegre: estética para cães e gatos, clínica veterinária, creche, hotel e gatil, com tele-busca e entrega. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#F7861C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Pet Repet | Estética, clínica, creche e hotel pet">
+<meta property="og:description" content="Rua Dr. Vale, 166, Moinhos de Vento, Porto Alegre. Agende pelo WhatsApp.">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PetStore",
+  "name": "Pet Repet",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Dr. Vale, 166",
+    "addressLocality": "Porto Alegre",
+    "addressRegion": "RS",
+    "postalCode": "90560-010",
+    "addressCountry": "BR"
+  },
+  "telephone": "+55-51-3273-3107",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "18:00"
+  }],
+  "sameAs": ["https://www.instagram.com/petrepetestetica/"]
+}
+</script>
+<style>
+:root{
+  --laranja:#F7861C;
+  --laranja-2:#FFA84A;
+  --laranja-escuro:#B85A00;
+  --escuro:#121212;
+  --escuro-2:#1C1C1C;
+  --texto:#161616;
+  --texto-2:#4A4A55;
+  --claro:#FFFCF7;
+  --creme:#FFF1E4;
+  --borda:#E6E1EA;
+  --raio:20px;
+  --sombra:0 6px 24px rgba(20,20,20,.07);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);font-size:16px;line-height:1.55;color:var(--texto);background:var(--claro);padding-bottom:92px}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--laranja-2);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+.rotulo{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--laranja-escuro);margin-bottom:8px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15}
+h2{font-size:clamp(1.6rem,6vw,2.3rem);margin-bottom:12px}
+h3{font-family:var(--sans);font-size:1.05rem;font-weight:700}
+.sub{color:var(--texto-2);max-width:60ch}
+section{padding:56px 0}
+
+/* botoes */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .15s,box-shadow .15s}
+.btn-acao{background:linear-gradient(135deg,var(--laranja),var(--laranja-2));color:#141414;box-shadow:0 8px 22px rgba(247,134,28,.35)}
+.btn-acao:hover{transform:translateY(-1px)}
+.btn-contorno{border:2px solid #fff;color:#fff}
+.btn-escuro{background:var(--escuro);color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,var(--laranja),var(--laranja-2))}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:#141414;font-family:var(--serif);font-size:1.3rem;font-weight:700;white-space:nowrap}
+.marca img{width:44px;height:44px;box-shadow:0 0 0 2px #141414;border-radius:50%;object-fit:cover;background:#fff}
+.topo .btn{min-height:42px;padding:8px 16px;font-size:.9rem}
+
+/* hero */
+.hero{background:radial-gradient(120% 80% at 80% 0%,#2a1a0c 0%,var(--escuro) 60%);color:#fff;padding:44px 0 56px}
+.hero .wrap{display:grid;gap:40px}
+.selo{display:inline-block;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 14px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--laranja-2);margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,9vw,3.4rem);margin-bottom:16px}
+.hero p.lead{color:#D9D9E0;font-size:1.08rem;margin-bottom:24px;max-width:52ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600}
+
+/* celular desenhado */
+.celular{justify-self:center;width:min(290px,86vw);background:#fff;color:var(--texto);border-radius:34px;padding:26px 20px 22px;border:8px solid #222;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(-2deg)}
+.celular .nome{font-family:var(--serif);font-size:1.35rem}
+.celular .nota{font-size:.82rem;color:var(--texto-2);margin-bottom:14px}
+.celular .item{display:flex;justify-content:space-between;align-items:center;border:1.5px solid var(--borda);border-radius:14px;padding:11px 14px;margin-bottom:8px;font-weight:600;font-size:.95rem}
+.celular .item span{font-size:.78rem;font-weight:600;color:var(--texto-2)}
+.celular .item.ativo{border-color:var(--laranja);background:#FFF3E8}
+.celular .enviar{margin-top:12px;text-align:center;border-radius:999px;padding:12px;background:linear-gradient(135deg,var(--laranja),var(--laranja-2));font-weight:700;font-size:.95rem}
+.celular .obs{margin-top:8px;text-align:center;font-size:.75rem;color:var(--texto-2)}
+
+/* cards */
+.grade{display:grid;gap:16px;margin-top:24px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:22px;box-shadow:var(--sombra)}
+.card p{color:var(--texto-2);margin-top:6px}
+.faixa{background:#F6F4FA}
+.servico .icone{width:44px;height:44px;border-radius:12px;background:#FFF1E4;display:grid;place-items:center;margin-bottom:14px}
+.servico .icone svg{width:22px;height:22px;stroke:var(--laranja-escuro)}
+.servico .destaque{margin-top:10px;font-size:.9rem;font-weight:600;color:var(--texto)}
+.servico .btn{margin-top:16px;min-height:44px;padding:10px 20px;font-size:.95rem}
+.tambem{margin-top:20px;color:var(--texto-2)}
+.tambem strong{color:var(--texto)}
+
+/* passos */
+.passo .num{width:36px;height:36px;border-radius:50%;background:var(--escuro);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:12px}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:24px}
+.galeria figure{border-radius:16px;overflow:hidden;background:#EEE;aspect-ratio:1/1}
+.galeria img{width:100%;height:100%;object-fit:cover}
+
+/* prova */
+.prova{background:var(--creme)}
+.prova .wrap{display:grid;gap:8px}
+.numero{font-family:var(--serif);font-size:clamp(4.5rem,22vw,7rem);line-height:1;color:var(--laranja-escuro)}
+.link-seta{display:inline-block;margin-top:10px;font-weight:700;color:var(--laranja-escuro)}
+
+/* contato */
+.contato .wrap{display:grid;gap:24px}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--borda);box-shadow:var(--sombra);aspect-ratio:4/3;background:#EEE}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+.dados dl{display:grid;gap:14px;margin:16px 0 20px}
+.dados dt{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--texto-2)}
+.dados dd{font-weight:600}
+.dados dd a{text-decoration-color:var(--laranja);text-underline-offset:3px}
+.dados .acoes .btn-contorno{border-color:var(--texto);color:var(--texto)}
+
+/* faq */
+details{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:16px 20px;margin-top:10px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--laranja-escuro)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--texto-2);margin-top:10px}
+
+/* chamada final */
+.final{background:var(--escuro);color:#fff;text-align:center}
+.final h2{color:var(--laranja-2)}
+.final p{color:#D9D9E0;margin:0 auto 24px;max-width:46ch}
+
+/* rodape */
+footer{background:#0B0B0B;color:#BDBDC6;font-size:.9rem;padding:32px 0}
+footer p+p{margin-top:6px}
+footer a{color:#fff}
+
+/* barra fixa */
+.barra{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(22,22,22,.96);color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:10px 10px 10px 18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.barra .txt{min-width:0}
+.barra strong{display:block;font-size:.95rem}
+.barra small{display:block;font-size:.78rem;color:#C9C9D2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra .btn{min-height:44px;padding:10px 18px;font-size:.95rem}
+
+@media (max-width:400px){
+  .wrap{padding:0 16px}
+  .marca{font-size:1.12rem;gap:8px}
+  .marca img{width:34px;height:34px}
+  .topo .btn{padding:8px 12px;font-size:.84rem}
+}
+@media (min-width:720px){
+  body{padding-bottom:0}
+  .barra{display:none}
+  section{padding:80px 0}
+  .hero{padding:72px 0 88px}
+  .hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center}
+  .grade.tres{grid-template-columns:repeat(3,1fr)}
+  .grade.duas{grid-template-columns:repeat(2,1fr)}
+  .galeria{grid-template-columns:repeat(3,1fr)}
+  .prova .wrap{grid-template-columns:auto 1fr;align-items:center;gap:40px}
+  .contato .wrap{grid-template-columns:1.1fr .9fr;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="logo.jpg" alt="" width="44" height="44" onerror="this.remove()">Pet Repet</a>
+    <a class="btn btn-escuro" data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">Falar com a gente</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="selo">Estética, clínica, creche e hotel pet</span>
+      <h1>Seu pet cuidado o dia todo, e você tranquilo.</h1>
+      <p class="lead">Estética para cães e gatos, clínica veterinária, creche e hotel, com tele-busca e entrega. No Moinhos de Vento, em Porto Alegre.</p>
+      <div class="acoes">
+        <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">Agendar no WhatsApp</a>
+        <a class="btn btn-contorno" href="#servicos">Conhecer os serviços</a>
+      </div>
+      <div class="chips">
+        <span class="chip">Nota 4,7 no Google</span>
+        <span class="chip">Rua Dr. Vale, 166, Moinhos de Vento</span>
+        <span class="chip">Seg. a sáb., 8h às 18h</span>
+      </div>
+    </div>
+
+    <div class="celular" aria-hidden="true">
+      <div class="nome">Pet Repet</div>
+      <div class="nota">4,7 no Google</div>
+      <div class="item ativo">Banho e tosa <span>agendar</span></div>
+      <div class="item">Creche <span>agendar</span></div>
+      <div class="item">Hotel pet <span>agendar</span></div>
+      <div class="item">Clínica veterinária <span>agendar</span></div>
+      <div class="enviar">Agendar pelo WhatsApp</div>
+      <div class="obs">A mensagem chega pronta no WhatsApp da Pet Repet.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="rotulo">Para a sua rotina</p>
+    <h2>Um lugar só para o dia a dia do seu pet</h2>
+    <div class="grade tres">
+      <div class="card">
+        <h3>Trabalha o dia todo</h3>
+        <p>Creche em meio à natureza, com agility e piscina, enquanto você trabalha.</p>
+      </div>
+      <div class="card">
+        <h3>Vai viajar</h3>
+        <p>Hotel para cães e gatil para gatos.</p>
+      </div>
+      <div class="card">
+        <h3>Sem tempo de levar e buscar</h3>
+        <p>Tele-busca e entrega. Combine pelo WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="servicos">
+  <div class="wrap">
+    <p class="rotulo">Serviços</p>
+    <h2>Do banho ao hotel</h2>
+    <p class="sub">Toque em Agendar e a mensagem do serviço chega pronta no WhatsApp.</p>
+    <div class="grade duas">
+      <article class="card servico">
+        <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16v2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-2Z"/><path d="M6 14V6a2 2 0 0 1 4 0"/><path d="M14 8h.01M17 6h.01M17 10h.01"/></svg></div>
+        <h3>Estética pet</h3>
+        <p>Banho e tosa para cães e gatos.</p>
+        <p class="destaque">Terças e quartas, 15% de desconto na estética.</p>
+        <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar: Estética pet (banho e tosa)." href="https://wa.me/5551995807844">Agendar estética</a>
+      </article>
+      <article class="card servico">
+        <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-4 3-6 6-10Z"/><path d="M12 13v8"/></svg></div>
+        <h3>Creche</h3>
+        <p>Creche em meio à natureza, com agility e piscina para brincar.</p>
+        <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar: Creche." href="https://wa.me/5551995807844">Agendar creche</a>
+      </article>
+      <article class="card servico">
+        <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>Hotel pet</h3>
+        <p>Hospedagem para cães e gatil para gatos.</p>
+        <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar: Hotel pet." href="https://wa.me/5551995807844">Agendar hotel</a>
+      </article>
+      <article class="card servico">
+        <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg></div>
+        <h3>Clínica veterinária</h3>
+        <p>Atendimento veterinário, inclusive de animais silvestres, com exames laboratoriais, limpeza de tártaro e cirurgias.</p>
+        <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar: Clínica veterinária." href="https://wa.me/5551995807844">Agendar consulta</a>
+      </article>
+    </div>
+    <p class="tambem"><strong>Também:</strong> tele-busca e entrega, cat sister a domicílio, rações, antipulgas e acessórios.</p>
+  </div>
+</section>
+
+<section id="fotos">
+  <div class="wrap">
+    <p class="rotulo">Fotos</p>
+    <h2>Por dentro da Pet Repet</h2>
+    <div class="galeria">
+      <figure><img src="foto-1.jpg" alt="Foto da Pet Repet, 1 de 6" loading="lazy"></figure>
+      <figure><img src="foto-2.jpg" alt="Foto da Pet Repet, 2 de 6" loading="lazy"></figure>
+      <figure><img src="foto-3.jpg" alt="Foto da Pet Repet, 3 de 6" loading="lazy"></figure>
+      <figure><img src="foto-4.jpg" alt="Foto da Pet Repet, 4 de 6" loading="lazy"></figure>
+      <figure><img src="foto-5.jpg" alt="Foto da Pet Repet, 5 de 6" loading="lazy"></figure>
+      <figure><img src="foto-6.jpg" alt="Foto da Pet Repet, 6 de 6" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="wrap">
+    <p class="rotulo">Como funciona</p>
+    <h2>Como agendar</h2>
+    <div class="grade tres">
+      <div class="card passo">
+        <div class="num">1</div>
+        <h3>Escolha o serviço</h3>
+        <p>Estética, creche, hotel ou consulta.</p>
+      </div>
+      <div class="card passo">
+        <div class="num">2</div>
+        <h3>Mande a mensagem</h3>
+        <p>Ela chega pronta no WhatsApp da Pet Repet, e o dia e o horário são combinados por lá.</p>
+      </div>
+      <div class="card passo">
+        <div class="num">3</div>
+        <h3>A gente busca, se precisar</h3>
+        <p>Tele-busca e entrega, ou atendimento na Rua Dr. Vale, 166, Moinhos de Vento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="prova">
+  <div class="wrap">
+    <div class="numero">4,7</div>
+    <div>
+      <p class="rotulo">Avaliações</p>
+      <h2>Quem conhece, recomenda</h2>
+      <p class="sub">Nota 4,7 no Google, com mais de 160 avaliações.</p>
+      <a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Pet%20Repet%20Pet%20Shop%2C%20Rua%20Dr.%20Vale%2C%20166%2C%20Porto%20Alegre" target="_blank" rel="noopener">Ver as avaliações no Google</a>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="mapa">
+      <iframe title="Mapa da Pet Repet, Rua Dr. Vale, 166, Moinhos de Vento, Porto Alegre" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20Dr.%20Vale%2C%20166%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre%20-%20RS%2C%2090560-010&amp;output=embed"></iframe>
+    </div>
+    <div class="dados">
+      <p class="rotulo">Onde estamos</p>
+      <h2>Endereço e horário</h2>
+      <dl>
+        <div><dt>Endereço</dt><dd>Rua Dr. Vale, 166, Moinhos de Vento, Porto Alegre/RS, CEP 90560-010</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sábado, das 8h às 18h. Domingo fechado.</dd></div>
+        <div><dt>WhatsApp</dt><dd><a data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">(51) 99580-7844</a></dd></div>
+        <div><dt>Telefone</dt><dd><a href="tel:+555132733107">(51) 3273-3107</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/petrepetestetica/" target="_blank" rel="noopener">@petrepetestetica</a></dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">Agendar no WhatsApp</a>
+        <a class="btn btn-contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Dr.%20Vale%2C%20166%2C%20Porto%20Alegre%20-%20RS" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="duvidas">
+  <div class="wrap">
+    <p class="rotulo">Dúvidas</p>
+    <h2>Perguntas frequentes</h2>
+    <details>
+      <summary>Onde fica a Pet Repet?</summary>
+      <p>Na Rua Dr. Vale, 166, Moinhos de Vento, em Porto Alegre.</p>
+    </details>
+    <details>
+      <summary>Qual o horário?</summary>
+      <p>Segunda a sábado, das 8h às 18h. Aos domingos, fechado.</p>
+    </details>
+    <details>
+      <summary>Precisa agendar?</summary>
+      <p>Sim. Combine o dia e o horário pelo WhatsApp.</p>
+    </details>
+    <details>
+      <summary>Vocês buscam e entregam?</summary>
+      <p>Sim, com tele-busca e entrega. Combine pelo WhatsApp.</p>
+    </details>
+    <details>
+      <summary>Atendem animais silvestres?</summary>
+      <p>Sim, a clínica veterinária atende também animais silvestres.</p>
+    </details>
+    <details>
+      <summary>Tem desconto na estética?</summary>
+      <p>Sim. Terças e quartas, 15% de desconto na estética.</p>
+    </details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Pronto para cuidar do seu pet?</h2>
+    <p>Chame no WhatsApp, conte o que seu pet precisa e combine o melhor horário.</p>
+    <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">Agendar no WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Pet Repet. Rua Dr. Vale, 166, Moinhos de Vento, Porto Alegre/RS.</p>
+    <p>Segunda a sábado, 8h às 18h. WhatsApp <a data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">(51) 99580-7844</a>. Telefone <a href="tel:+555132733107">(51) 3273-3107</a>.</p>
+  </div>
+</footer>
+
+<div class="barra">
+  <div class="txt">
+    <strong>Pet Repet</strong>
+    <small>Nota 4,7 no Google</small>
+  </div>
+  <a class="btn btn-acao" data-wa="Oi, Pet Repet. Quero agendar um atendimento para o meu pet." href="https://wa.me/5551995807844">Agendar</a>
+</div>
+
+<script>
+"use strict";
+/* Pet Repet: monta os links do WhatsApp com a mensagem de cada botao e esconde fotos que nao carregaram. */
+var PR_WHATSAPP = "5551995807844";
+
+document.querySelectorAll("[data-wa]").forEach(function (link) {
+  link.href = "https://wa.me/" + PR_WHATSAPP + "?text=" + encodeURIComponent(link.getAttribute("data-wa"));
+  link.target = "_blank";
+  link.rel = "noopener";
+});
+
+(function prGaleria() {
+  var secao = document.getElementById("fotos");
+  var figuras = secao.querySelectorAll("figure");
+  var restantes = figuras.length;
+  function falhou(fig) {
+    fig.remove();
+    restantes -= 1;
+    if (restantes === 0) secao.remove();
+  }
+  figuras.forEach(function (fig) {
+    var img = fig.querySelector("img");
+    if (img.complete && img.naturalWidth === 0) { falhou(fig); return; }
+    img.addEventListener("error", function () { falhou(fig); }, { once: true });
+  });
+})();
+</script>
+</body>
+</html>
