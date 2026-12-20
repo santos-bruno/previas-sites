@@ -99,13 +99,15 @@ section{padding:64px 0}
 footer{background:var(--rodape-fundo);color:var(--rodape-texto);font-size:.86rem;padding:28px 0}
 footer p+p{margin-top:6px}
 footer a{text-underline-offset:3px}
-.pv-flut{position:fixed;right:14px;bottom:14px;z-index:40;display:flex;align-items:center;gap:10px;transition:opacity .2s,transform .2s,visibility 0s}
+.pv-flut{position:fixed;left:12px;right:12px;bottom:12px;margin:0 auto;width:max-content;max-width:calc(100vw - 24px);z-index:40;display:flex;align-items:stretch;gap:2px;padding:5px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.22);transition:opacity .2s,transform .2s,visibility 0s}
 .pv-flut.pv-oculto{opacity:0;transform:translateY(16px);visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
-.pv-ajuda{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border:0;border-radius:999px;background:var(--marca);color:var(--sobre-marca);font:700 .92rem var(--sans);cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.22)}
-.pv-ajuda svg{width:20px;height:20px}
-.pv-zap{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25D366;box-shadow:0 8px 24px rgba(0,0,0,.22);text-decoration:none}
-.pv-zap svg{width:30px;height:30px;fill:#fff}
-.pv-painel{position:fixed;right:14px;bottom:84px;z-index:41;width:min(360px,calc(100vw - 28px));max-height:min(70vh,560px);display:flex;flex-direction:column;background:#fff;color:#1A1A1A;border:1px solid #E2DED8;border-radius:20px;box-shadow:0 18px 48px rgba(0,0,0,.28);overflow:hidden}
+.pv-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:64px;min-height:54px;padding:6px 10px;border:0;border-radius:999px;background:transparent;color:#2B2B30;font:700 .72rem var(--sans);text-decoration:none;cursor:pointer}
+.pv-item svg{width:22px;height:22px}
+.pv-item:hover,.pv-item[aria-expanded="true"]{background:#F2F0EC}
+.pv-item.pv-zap{background:#1F8F4A;color:#fff;min-width:76px}
+.pv-item.pv-zap svg{fill:#fff}
+.pv-item.pv-zap:hover{background:#18753C}
+.pv-painel{position:fixed;right:12px;bottom:82px;z-index:41;width:min(360px,calc(100vw - 28px));max-height:min(70vh,560px);display:flex;flex-direction:column;background:#fff;color:#1A1A1A;border:1px solid #E2DED8;border-radius:20px;box-shadow:0 18px 48px rgba(0,0,0,.28);overflow:hidden}
 .pv-painel[hidden]{display:none}
 .pv-cab{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--marca);color:var(--sobre-marca);padding:14px 16px}
 .pv-cab strong{display:block;font-size:.98rem}
@@ -144,11 +146,11 @@ footer a{text-underline-offset:3px}
   .servs-link{grid-column:3}
   .prova .wrap{grid-template-columns:auto 1fr;align-items:center;gap:48px}
   .visita .cols{grid-template-columns:1fr 1fr}
-  .pv-flut{right:24px;bottom:24px}
+  .pv-flut{left:auto;right:24px;bottom:24px;margin:0}
   .nicho-olhar.var-B .hero,.nicho-salao.var-A .hero{padding-top:40px}
   .nicho-olhar.var-B .hero h1,.nicho-salao.var-A .hero h1{max-width:24ch;font-size:clamp(2.3rem,4.6vw,3.6rem)}
   .nicho-olhar.var-B .arte,.nicho-salao.var-A .arte{width:120px;margin-bottom:14px}
-  .pv-painel{right:24px;bottom:96px}
+  .pv-painel{right:24px;bottom:94px}
 }
 @media (max-width:759px){
   .hero{padding:28px 0 44px}
@@ -228,8 +230,7 @@ footer a{text-underline-offset:3px}
 <div class="pv-msgs" id="pv-msgs" aria-live="polite"></div><div class="pv-opc" id="pv-opc"></div>
 <form class="pv-form" id="pv-form"><label class="sr" for="pv-pergunta">Sua pergunta</label><input id="pv-pergunta" type="text" placeholder="Outra pergunta" maxlength="300" autocomplete="off"><button type="submit">Enviar</button></form>
 </div>
-<div class="pv-flut"><button type="button" class="pv-ajuda" id="pv-ajuda" aria-expanded="false" aria-controls="pv-painel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Dúvidas?</button>
-<a class="pv-zap" data-wa="Oi, Grooming Place. Vi a página de vocês e quero agendar um horário." href="https://wa.me/5551992230953" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3Z"/></svg></a></div>
+<nav class="pv-flut" aria-label="Contato rápido"><button type="button" class="pv-item" id="pv-ajuda" aria-expanded="false" aria-controls="pv-painel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg><span>Dúvidas</span></button><a class="pv-item" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Eudoro%20Berlink%2C%20955%2C%20Auxiliadora%2C%20Porto%20Alegre/RS&amp;destination_place_id=ChIJlYCRcNB5GZURvhzdWdULixU" target="_blank" rel="noopener" aria-label="Rota no Google Maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Rota</span></a><a class="pv-item" href="tel:+5551992230953" aria-label="Ligar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Ligar</span></a><a class="pv-item pv-zap" data-wa="Oi, Grooming Place. Vi a página de vocês e quero agendar um horário." href="https://wa.me/5551992230953" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3Z"/></svg><span>WhatsApp</span></a></nav>
 <script>
 "use strict";
 /* Prévia de prospecção. O assistente responde só com dados da ficha do Google (não é IA). */
