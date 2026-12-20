@@ -42,7 +42,7 @@ section{padding:64px 0}
 .btn-acao:hover{background:var(--destaque-hover)}
 .btn-linha{border-color:currentColor;color:var(--marca)}
 .btn-linha:hover{background:var(--marca);color:var(--sobre-marca);border-color:var(--marca)}
-.topo{position:sticky;top:0;z-index:20;background:var(--topo-fundo);border-bottom:1px solid var(--borda)}
+.topo{position:sticky;top:0;z-index:20;background:var(--topo-fundo);border-bottom:1px solid var(--hero-borda)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
 .marca{font-family:var(--titulo);font-weight:var(--peso-titulo);font-size:1.15rem;text-decoration:none;color:var(--topo-texto);line-height:1.1;min-width:0}
 .marca small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7;font-weight:600;margin-top:2px}
@@ -151,12 +151,15 @@ footer a{text-underline-offset:3px}
 :root{--titulo:"Cormorant Garamond","Iowan Old Style",Georgia,serif;--peso-titulo:500;--raio:16px;--raio-btn:999px}
 .hero h1{font-size:clamp(2.3rem,9vw,4rem);margin-bottom:16px;max-width:15ch}
 .hero h1 em{color:var(--marca-2)}
-.var-A .arte{width:min(58vw,240px);border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--fundo-2);padding:18px 10px 0}
+.var-A .arte{width:min(58vw,240px)}
+.var-A .arte svg{border-radius:999px 999px 18px 18px;background:var(--fundo-2);padding:18px 10px 0}
+.arte figcaption{position:static;text-align:center;margin-top:6px}
 .var-B .hero{text-align:center;padding-bottom:0}
 .var-B .hero h1,.var-B .hero .lead{margin-left:auto;margin-right:auto}
 .var-B .acoes,.var-B .chips{justify-content:center}
 .var-B .pv-nota{display:flex;justify-content:center}
-.var-B .arte{width:min(44vw,180px);border-radius:50%;overflow:hidden;background:var(--fundo-2);padding:8px}
+.var-B .arte{width:min(44vw,180px)}
+.var-B .arte svg{border-radius:50%;background:var(--fundo-2);padding:8px}
 .fita{overflow:hidden;border-top:1px solid var(--hero-borda);border-bottom:1px solid var(--hero-borda);margin-top:44px;padding:14px 0;white-space:nowrap}
 .fita-trilho{display:inline-flex;gap:28px;animation:pvFita 40s linear infinite;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
 .fita-trilho span::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin-left:28px;vertical-align:middle;opacity:.5}
