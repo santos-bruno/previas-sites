@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6B1F33">
 <!--
-  PRÉVIA DE PROSPECÇÃO. Versão de 20/12/2026, gerada por sites/gerador/gerar.py (nicho olhar, topo A).
+  PRÉVIA DE PROSPECÇÃO. Versão de 20/12/2026, gerada por sites/gerador/gerar.py (nicho unhas, topo A).
   Dados tirados da ficha pública do Google em 20/12/2026.
   WhatsApp: 5551996273993 é o telefone da ficha. NÃO foi confirmado como WhatsApp.
   Ficha: https://www.google.com/maps/search/?api=1&query=Victoria%20Nail%20designer&query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8
@@ -36,7 +36,7 @@ em{font-style:italic}
 .rotulo{font-family:var(--sans);font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--marca);margin-bottom:10px}
 .sub{color:var(--texto-2);max-width:60ch}
 section{padding:64px 0}
-.aviso{background:var(--aviso-fundo);color:var(--aviso-texto);font-size:.8rem;text-align:center;padding:8px 16px}
+.aviso{background:var(--aviso-fundo);color:var(--aviso-texto);font-size:.74rem;line-height:1.35;text-align:center;padding:6px 16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:var(--raio-btn);font-weight:700;text-decoration:none;white-space:nowrap;border:2px solid transparent;transition:background-color .15s,border-color .15s,color .15s}
 .btn-acao{background:var(--destaque);color:var(--sobre-destaque)}
 .btn-acao:hover{background:var(--destaque-hover)}
@@ -45,7 +45,7 @@ section{padding:64px 0}
 .topo{position:sticky;top:0;z-index:20;background:var(--topo-fundo);border-bottom:1px solid var(--hero-borda)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
 .marca{font-family:var(--titulo);font-weight:var(--peso-titulo);font-size:1.15rem;text-decoration:none;color:var(--topo-texto);line-height:1.1;min-width:0}
-.marca small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7;font-weight:600;margin-top:2px}
+.marca small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-top:2px}
 .topo .btn{min-height:42px;padding:8px 16px;font-size:.9rem}
 .hero{position:relative;overflow:hidden;background:var(--hero-fundo);color:var(--hero-texto);padding:44px 0 60px}
 .hero .lead{color:var(--hero-texto-2);font-size:1.08rem;margin:0 0 24px;max-width:54ch}
@@ -99,7 +99,8 @@ section{padding:64px 0}
 footer{background:var(--rodape-fundo);color:var(--rodape-texto);font-size:.86rem;padding:28px 0}
 footer p+p{margin-top:6px}
 footer a{text-underline-offset:3px}
-.pv-flut{position:fixed;right:14px;bottom:14px;z-index:40;display:flex;align-items:center;gap:10px}
+.pv-flut{position:fixed;right:14px;bottom:14px;z-index:40;display:flex;align-items:center;gap:10px;transition:opacity .2s,transform .2s,visibility 0s}
+.pv-flut.pv-oculto{opacity:0;transform:translateY(16px);visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
 .pv-ajuda{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border:0;border-radius:999px;background:var(--marca);color:var(--sobre-marca);font:700 .92rem var(--sans);cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.22)}
 .pv-ajuda svg{width:20px;height:20px}
 .pv-zap{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25D366;box-shadow:0 8px 24px rgba(0,0,0,.22);text-decoration:none}
@@ -137,10 +138,24 @@ footer a{text-underline-offset:3px}
   .hero{padding:72px 0 88px}
   .difs ul{grid-template-columns:repeat(var(--n-difs,4),1fr)}
   .servicos .grade{grid-template-columns:repeat(3,1fr)}
+  .servs{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;padding:4px 28px}
+  .servs li:nth-child(2){border-top:0}
+  .servs li{grid-template-columns:auto 1fr auto;align-items:center}
+  .servs-link{grid-column:3}
   .prova .wrap{grid-template-columns:auto 1fr;align-items:center;gap:48px}
   .visita .cols{grid-template-columns:1fr 1fr}
   .pv-flut{right:24px;bottom:24px}
+  .nicho-olhar.var-B .hero,.nicho-salao.var-A .hero{padding-top:40px}
+  .nicho-olhar.var-B .hero h1,.nicho-salao.var-A .hero h1{max-width:24ch;font-size:clamp(2.3rem,4.6vw,3.6rem)}
+  .nicho-olhar.var-B .arte,.nicho-salao.var-A .arte{width:120px;margin-bottom:14px}
   .pv-painel{right:24px;bottom:96px}
+}
+@media (max-width:759px){
+  .hero{padding:28px 0 44px}
+  .hero .wrap{display:flex;flex-direction:column}
+  .hero .hero-txt{order:1}
+  body .hero .arte{order:2;width:min(48vw,190px);max-width:none;margin:30px auto 0;padding:12px}
+  body .var-B .hero .arte svg{max-width:170px}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important}
@@ -148,39 +163,34 @@ footer a{text-underline-offset:3px}
   .pv-revela{opacity:1!important;transform:none!important}
 }
 
-:root{--titulo:"Cormorant Garamond","Iowan Old Style",Georgia,serif;--peso-titulo:500;--raio:16px;--raio-btn:999px}
-.hero h1{font-size:clamp(2.3rem,9vw,4rem);margin-bottom:16px;max-width:15ch}
-.hero h1 em{color:var(--marca-2)}
+:root{--titulo:"Avenir Next","Futura","Century Gothic","Trebuchet MS",system-ui,sans-serif;--peso-titulo:600;--raio:14px;--raio-btn:999px}
+.hero h1{font-size:clamp(2.1rem,8.4vw,3.6rem);margin-bottom:16px;max-width:16ch;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--marca-2)}
+h2{letter-spacing:-.01em}
 .var-A .arte{width:min(58vw,240px)}
 .var-A .arte svg{border-radius:999px 999px 18px 18px;background:var(--fundo-2);padding:18px 10px 0}
 .arte figcaption{position:static;text-align:center;margin-top:6px}
-.var-B .hero{text-align:center;padding-bottom:0}
-.var-B .hero h1,.var-B .hero .lead{margin-left:auto;margin-right:auto}
-.var-B .acoes,.var-B .chips{justify-content:center}
-.var-B .pv-nota{display:flex;justify-content:center}
-.var-B .arte{width:min(44vw,180px)}
-.var-B .arte svg{border-radius:50%;background:var(--fundo-2);padding:8px}
-.fita{overflow:hidden;border-top:1px solid var(--hero-borda);border-bottom:1px solid var(--hero-borda);margin-top:44px;padding:14px 0;white-space:nowrap}
-.fita-trilho{display:inline-flex;gap:28px;animation:pvFita 40s linear infinite;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
-.fita-trilho span::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin-left:28px;vertical-align:middle;opacity:.5}
-@keyframes pvFita{to{transform:translateX(-50%)}}
+.cartela{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px;list-style:none}
+.cartela li{display:flex;align-items:center;gap:10px;background:var(--cartao);border:1px solid var(--borda);border-radius:var(--raio);padding:12px 14px;font-weight:600;font-size:.95rem}
+.cartela li::before{content:"";flex:none;width:14px;height:22px;border-radius:7px 7px 4px 4px;background:var(--marca-2)}
+.cartela li:nth-child(3n+2)::before{background:var(--marca)}
+.cartela li:nth-child(3n)::before{background:var(--destaque)}
 .lista{list-style:none;margin-top:28px;display:grid;gap:0;border-top:1px solid var(--borda)}
 .lista li{padding:20px 0;border-bottom:1px solid var(--borda);display:grid;gap:4px}
-.lista h3{font-family:var(--titulo);font-weight:500;font-size:1.45rem}
+.lista h3{font-size:1.2rem}
 .lista p{color:var(--texto-2)}
 .lista .btn{justify-self:start;margin-top:8px;min-height:40px;padding:8px 18px;font-size:.88rem}
-.tecnicas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.tecnicas span{border:1px solid var(--borda);background:var(--cartao);border-radius:999px;padding:10px 18px;font-weight:600}
 @media (min-width:760px){
   .var-A .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
   .var-A .arte{order:2;width:100%;max-width:340px;margin:0}
-  .lista{grid-template-columns:1fr 1fr;column-gap:48px;border-top:0}
+  .cartela{grid-template-columns:repeat(4,1fr)}
+  .lista{grid-template-columns:repeat(3,1fr);column-gap:32px;border-top:0}
   .lista li{border-top:1px solid var(--borda);border-bottom:0}
 }
 </style>
 </head>
-<body class="nicho-olhar var-A">
-<p class="aviso">Prévia de demonstração, montada com os dados públicos da ficha do Google. Ainda não é o site oficial do negócio.</p>
+<body class="nicho-unhas var-A">
+<p class="aviso">Prévia de demonstração com dados públicos do Google. Ainda não é o site oficial.</p>
 <header class="topo"><div class="wrap"><a class="marca" href="#inicio">Victoria Nail<small>Nail designer</small></a>
 <a class="btn btn-acao" data-wa="Oi, Victoria. Vi a página de vocês e quero agendar um horário." href="https://wa.me/5551996273993">WhatsApp</a></div></header>
 <main id="inicio">
@@ -196,12 +206,12 @@ footer a{text-underline-offset:3px}
 <path d="M120 220 q30 20 60 6" style="fill:none;stroke:#D4A486;stroke-width:4;stroke-linecap:round"/>
 <g class="pv-brilho" transform="translate(96 110) scale(1.3)" style="fill:var(--arte-brilho)"><path d="M0-10 2.2-2.2 10 0 2.2 2.2 0 10-2.2 2.2-10 0-2.2-2.2Z"/></g><g class="pv-brilho" transform="translate(330 230)" style="fill:var(--arte-brilho)"><path d="M0-10 2.2-2.2 10 0 2.2 2.2 0 10-2.2 2.2-10 0-2.2-2.2Z"/></g>
 </svg>
-<figcaption>Ilustração</figcaption></figure><div class="hero-txt"><span class="selo">Nail designer no Centro Histórico</span><h1>Alongamento de unhas <em>com aparência natural.</em></h1><p class="lead">Fibra de vidro, molde F1, soft gel e cutilagem russa, na Rua Dr. Flores. De segunda a sexta, das 9h às 19h.</p><div class="pv-nota"><a class="nota-google" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria%20Nail%20designer&amp;query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8" target="_blank" rel="noopener" aria-label="Nota 5,0 no Google, 172 avaliações"><span class="n">5,0</span><span class="est" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span><small>172 avaliações no Google</small></a></div><div class="acoes"><a class="btn btn-acao" data-wa="Oi, Victoria. Vi a página de vocês e quero agendar um horário." href="https://wa.me/5551996273993">Agendar no WhatsApp</a><a class="btn btn-linha" href="#servicos">Ver os serviços</a></div><div class="chips"><span class="chip status" id="pv-status" hidden></span><span class="chip">Centro Histórico, Porto Alegre</span><span class="chip">Seg. a sex., 9h às 19h</span></div></div></div></section>
+<figcaption>Ilustração</figcaption></figure><div class="hero-txt"><span class="selo">Nail designer no Centro Histórico</span><h1>Alongamento de unhas <em>com aparência natural.</em></h1><p class="lead">Fibra de vidro, molde F1, soft gel e cutilagem russa, na Rua Dr. Flores. De segunda a sexta, das 9h às 19h.</p><div class="acoes"><a class="btn btn-acao" data-wa="Oi, Victoria. Vi a página de vocês e quero agendar um horário." href="https://wa.me/5551996273993">Agendar no WhatsApp</a><a class="btn btn-linha" href="#servicos">Ver os serviços</a></div><div class="pv-nota"><a class="nota-google" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria%20Nail%20designer&amp;query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8" target="_blank" rel="noopener" aria-label="Nota 5,0 no Google, 172 avaliações"><span class="n">5,0</span><span class="est" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span><small>172 avaliações no Google</small></a></div><div class="chips"><span class="chip status" id="pv-status" hidden></span><span class="chip">Centro Histórico, Porto Alegre</span></div></div></div></section>
 <section class="difs" aria-label="Destaques da ficha do Google" style="--n-difs:4"><div class="wrap"><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z"/></svg><span>Alongamento com aparência natural</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Agende com antecedência</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><span>Espaço LGBTQ+ friendly</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Crédito e débito</span></li></ul></div></section>
-<section class="servicos" id="servicos"><div class="wrap"><p class="rotulo">Técnicas</p><h2>Escolha a técnica</h2><p class="sub">As técnicas que a ficha do Google mostra. Toque em Agendar e a mensagem chega pronta no WhatsApp.</p><div class="tecnicas"><span>Fibra de vidro</span><span>Molde F1</span><span>Soft gel</span><span>Esmaltação em gel</span><span>Blindagem</span><span>Banho de gel</span><span>Cutilagem russa</span></div><ul class="lista"><li><h3>Alongamento</h3><p>Fibra de vidro, molde F1 ou soft gel.</p><a class="btn btn-linha" data-wa="Oi, Victoria. Quero agendar: Alongamento." href="https://wa.me/5551996273993">Agendar</a></li><li><h3>Manutenção e esmaltação em gel</h3><p>Esmaltação em gel, blindagem e banho de gel.</p><a class="btn btn-linha" data-wa="Oi, Victoria. Quero agendar: Manutenção e esmaltação em gel." href="https://wa.me/5551996273993">Agendar</a></li><li><h3>Cutilagem russa</h3><p>Cutilagem russa para acabamento das unhas.</p><a class="btn btn-linha" data-wa="Oi, Victoria. Quero agendar: Cutilagem russa." href="https://wa.me/5551996273993">Agendar</a></li></ul></div></section>
+<section class="servicos" id="servicos"><div class="wrap"><p class="rotulo">Técnicas</p><h2>Escolha a técnica</h2><p class="sub">Toque em Agendar e a mensagem do serviço chega pronta no WhatsApp.</p><ul class="cartela"><li>Fibra de vidro</li><li>Molde F1</li><li>Soft gel</li><li>Esmaltação em gel</li><li>Blindagem</li><li>Banho de gel</li><li>Cutilagem russa</li></ul><ul class="lista"><li><h3>Alongamento</h3><p>Fibra de vidro, molde F1 ou soft gel.</p><a class="btn btn-linha" data-wa="Oi, Victoria. Quero agendar: Alongamento." href="https://wa.me/5551996273993">Agendar</a></li><li><h3>Manutenção e esmaltação em gel</h3><p>Esmaltação em gel, blindagem e banho de gel.</p><a class="btn btn-linha" data-wa="Oi, Victoria. Quero agendar: Manutenção e esmaltação em gel." href="https://wa.me/5551996273993">Agendar</a></li><li><h3>Cutilagem russa</h3><p>Cutilagem russa para acabamento das unhas.</p><a class="btn btn-linha" data-wa="Oi, Victoria. Quero agendar: Cutilagem russa." href="https://wa.me/5551996273993">Agendar</a></li></ul></div></section>
 
-<section class="prova" id="avaliacoes"><div class="wrap"><div><div class="numero">5,0</div><div class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></div></div><div><p class="rotulo">Avaliações no Google</p><h2>Nota 5,0, com 172 avaliações</h2><p class="sub">É a nota de quem já foi atendido e deixou a avaliação na ficha do Google.</p><p class="fonte">Conforme a ficha do Google em 20/12/2026.</p><a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria%20Nail%20designer&amp;query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8" target="_blank" rel="noopener">Ver as avaliações no Google</a></div></div></section>
-<section class="visita" id="visita"><div class="wrap"><p class="rotulo">Onde fica</p><h2>Na Rua Dr. Flores, no Centro</h2><div class="cols"><div class="bloco"><h3>Endereço</h3><p style="margin-top:8px">R. Dr. Flores, 105, Centro Histórico, Porto Alegre/RS</p><a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria%20Nail%20designer&amp;query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8" target="_blank" rel="noopener">Abrir no Google Maps</a><p class="obs">Pagamento: Cartão de crédito ou débito.</p><p class="obs">Instagram: <a href="https://www.instagram.com/viccnail/" target="_blank" rel="noopener">@viccnail</a></p></div><div class="bloco"><h3>Horário</h3><table aria-label="Horário de atendimento" style="margin-top:8px"><tr data-dia="1"><td>Segunda</td><td>9h às 19h</td></tr><tr data-dia="2"><td>Terça</td><td>9h às 19h</td></tr><tr data-dia="3"><td>Quarta</td><td>9h às 19h</td></tr><tr data-dia="4"><td>Quinta</td><td>9h às 19h</td></tr><tr data-dia="5"><td>Sexta</td><td>9h às 19h</td></tr><tr data-dia="6"><td>Sábado</td><td>Fechado</td></tr><tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr></table><p class="obs">Dia sem horário na ficha aparece como fechado.</p><p class="fonte">Conforme a ficha do Google em 20/12/2026.</p></div></div></div></section>
+<section class="prova" id="avaliacoes"><div class="wrap"><div><div class="numero">5,0</div><div class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></div></div><div><h2>Nota 5,0, com 172 avaliações</h2><p class="fonte">Conforme a ficha do Google em 20/12/2026.</p><a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria%20Nail%20designer&amp;query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8" target="_blank" rel="noopener">Ver as avaliações no Google</a></div></div></section>
+<section class="visita" id="visita"><div class="wrap"><p class="rotulo">Onde fica</p><h2>Na Rua Dr. Flores, no Centro</h2><div class="cols"><div class="bloco"><h3>Endereço</h3><p style="margin-top:8px">R. Dr. Flores, 105, Centro Histórico, Porto Alegre/RS</p><a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Victoria%20Nail%20designer&amp;query_place_id=ChIJl1yF-8qDGZURm23Zw2M0EJ8" target="_blank" rel="noopener">Abrir no Google Maps</a><p class="obs">Pagamento: Cartão de crédito ou débito.</p><p class="obs">Instagram: <a href="https://www.instagram.com/viccnail/" target="_blank" rel="noopener">@viccnail</a></p></div><div class="bloco"><h3>Horário</h3><table aria-label="Horário de atendimento" style="margin-top:8px"><tr data-dia="1"><td>Segunda</td><td>9h às 19h</td></tr><tr data-dia="2"><td>Terça</td><td>9h às 19h</td></tr><tr data-dia="3"><td>Quarta</td><td>9h às 19h</td></tr><tr data-dia="4"><td>Quinta</td><td>9h às 19h</td></tr><tr data-dia="5"><td>Sexta</td><td>9h às 19h</td></tr><tr data-dia="6"><td>Sábado</td><td>Fechado</td></tr><tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr></table><p class="fonte">Conforme a ficha do Google em 20/12/2026.</p></div></div></div></section>
 <section class="final"><div class="wrap"><h2>Unhas prontas para a semana</h2><p>Chame no WhatsApp e escolha a técnica.</p><a class="btn btn-acao" data-wa="Oi, Victoria. Vi a página de vocês e quero agendar um horário." href="https://wa.me/5551996273993">Chamar no WhatsApp</a></div></section>
 </main>
 <footer><div class="wrap"><p>Victoria Nail designer. R. Dr. Flores, 105, Centro Histórico, Porto Alegre/RS.</p><p>Prévia de demonstração. Dados da ficha pública do Google em 20/12/2026.</p></div></footer>
@@ -281,9 +291,9 @@ footer a{text-underline-offset:3px}
     e.preventDefault(); var i = document.getElementById("pv-pergunta"), t = i.value.trim(); if (!t) return;
     diz(esc(t), true); diz("Essa eu não sei pela ficha do Google. " + link(t, "Enviar sua pergunta no WhatsApp") + "."); i.value = "";
   });
-  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("pv-vis"); io.unobserve(x.target); } }); }, { threshold: .12 });
-    document.querySelectorAll("main section:not(.hero):not(.difs)").forEach(function (sec) { sec.classList.add("pv-revela"); io.observe(sec); });
+  var flut = document.querySelector(".pv-flut"), alvo = document.querySelector(".hero .acoes");
+  if (flut && alvo && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) { es.forEach(function (x) { if (painel.hidden) flut.classList.toggle("pv-oculto", x.isIntersecting); }); }, { threshold: .4 }).observe(alvo);
   }
 })();
 </script>
